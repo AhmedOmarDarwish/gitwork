@@ -1,2 +1,3 @@
 Hello Ahmed, Welcome to Git!
 First line in file
+Third line in file
