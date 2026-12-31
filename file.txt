@@ -1,1 +1,2 @@
 Hello Ahmed, Welcome to Git!
+First line in file
