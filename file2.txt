@@ -1,2 +1,3 @@
 ﻿line one in new file
 stage line
+stage line from local
